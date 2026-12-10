@@ -118,6 +118,17 @@ python query_runner.py --semantic --list   # List semantic queries
 | `07-disambiguation.rq`   | Disambiguate terms with parent class context       |
 | `08-hierarchy-tree.rq`   | Class hierarchy tree (2 levels deep)               |
 
+### Run the Semantic Query Smoke Tests
+
+From the repository root, use a Python environment with pytest and RDFLib installed:
+
+```bash
+python -m pytest tests/test_rdflib_queries.py
+```
+
+The suite loads the checked-in Turtle once and checks the projected variables and representative class relationships for all eight RDFLib queries.
+It runs offline with the files in this checkout.
+
 ## Performance: Pickle Caching
 
 The ontology contains 120,000+ triples and takes several seconds to parse. To improve startup time, the query runner automatically caches the parsed graph:
