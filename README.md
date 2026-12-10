@@ -25,6 +25,8 @@ but how they relate to one another in terms of authority, chronology, and theolo
 | **The Magisterium**  | The teaching authority (Papal Encyclicals, Conciliar Documents) and their levels of certainty. |
 | **Relational Logic** | Predicates that define "Interpretation," "Clarification," and "Succession."                    |
 
+Browse the classes, definitions, and property domains and ranges in the [Semantic Canon vocabulary reference](docs/vocabulary.md).
+
 ## 🚀 Getting Started
 
 The primary "source of truth" for this ontology is hosted on **WebProtégé**.
